@@ -1,0 +1,56 @@
+{
+  "name": "scape-marketplace",
+  "owner": {
+    "name": "Scape",
+    "url": "https://scape.work"
+  },
+  "metadata": {
+    "description": "Curated Claude Code plugins for Scape users",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques.",
+      "author": {
+        "name": "Jesse Vincent",
+        "url": "https://github.com/obra"
+      },
+      "homepage": "https://github.com/obra/superpowers",
+      "tags": ["skills", "tdd", "debugging", "collaboration", "best-practices"],
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    },
+    {
+      "name": "compound-engineering",
+      "description": "AI-powered development tools that get smarter with every use. Brainstorm, plan, work, review, and compound your engineering knowledge.",
+      "author": {
+        "name": "Kieran Klaassen",
+        "url": "https://github.com/kieranklaassen"
+      },
+      "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+      "tags": ["ai-powered", "workflow-automation", "code-review", "knowledge-management"],
+      "source": {
+        "source": "github",
+        "repo": "EveryInc/compound-engineering-plugin",
+        "directory": "plugins/compound-engineering"
+      }
+    },
+    {
+      "name": "gsd-ralph",
+      "description": "GSD planning + Ralph Loop autonomous execution. Plan phases interactively, then hand off for batch execution with full state tracking.",
+      "author": {
+        "name": "smaluhn",
+        "url": "https://github.com/smaluhn"
+      },
+      "homepage": "https://github.com/smaluhn/gsd-ralph",
+      "tags": ["planning", "automation", "gsd", "autonomous"],
+      "source": {
+        "source": "github",
+        "repo": "smaluhn/gsd-ralph"
+      }
+    }
+  ]
+}
